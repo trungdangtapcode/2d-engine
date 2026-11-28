@@ -1,0 +1,12 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+**/Build/
+/Practice/
+/artifacts/
+/.codex-tmp/
+TestResults/
+*.suo
+*.user
+.env
+.env.*
