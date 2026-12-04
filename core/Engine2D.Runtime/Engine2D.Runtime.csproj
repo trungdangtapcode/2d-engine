@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Engine2D.Core/Engine2D.Core.csproj" />
+    <ProjectReference Include="../Platformer.Graphics/Platformer.Graphics.csproj" />
+    <PackageReference Include="System.Drawing.Common" Version="[10.0.0]" />
+    <Compile Include="../Platformer.Runtime/GameWindow.cs" Link="Windows/GameWindow.cs" />
+  </ItemGroup>
+</Project>
