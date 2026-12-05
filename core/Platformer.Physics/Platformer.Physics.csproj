@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Platformer.Core\Platformer.Core.csproj" />
+    <PackageReference Include="Box2D.NET" Version="[3.1.654]" />
+  </ItemGroup>
+</Project>
