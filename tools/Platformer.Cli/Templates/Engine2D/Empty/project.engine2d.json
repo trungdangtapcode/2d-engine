@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "name": "New Game",
+  "startupScene": "main",
+  "scenes": [
+    { "id": "main", "name": "Main", "path": "Scenes/Main.scene.json" }
+  ],
+  "assetRoot": "Assets",
+  "window": { "title": "New Game", "width": 960, "height": 540, "closeOnEscape": false },
+  "graphics": { "backend": "Direct3D11", "clearColor": [0.06, 0.08, 0.11, 1.0] },
+  "inputActions": {}
+}

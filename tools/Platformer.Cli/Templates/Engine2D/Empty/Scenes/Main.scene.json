@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "name": "Main",
+  "size": { "x": 960, "y": 540 },
+  "physics": {
+    "gravity": { "x": 0, "y": 0 },
+    "pixelsPerMeter": 100,
+    "fixedStepSeconds": 0.016666667,
+    "substeps": 4
+  },
+  "activeCameraEntityId": "camera",
+  "entities": [
+    {
+      "id": "camera",
+      "name": "Main Camera",
+      "enabled": true,
+      "position": { "x": 480, "y": 270 },
+      "size": { "x": 1, "y": 1 },
+      "rotationRadians": 0,
+      "camera": { "zoom": 1 }
+    }
+  ]
+}
