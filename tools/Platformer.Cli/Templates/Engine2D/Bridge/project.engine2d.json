@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "name": "Bridge Run",
+  "startupScene": "main",
+  "scenes": [
+    {
+      "id": "main",
+      "name": "Bridge Run",
+      "path": "Scenes/Main.scene.json"
+    }
+  ],
+  "assetRoot": "Assets",
+  "window": {
+    "title": "Bridge Run",
+    "width": 1280,
+    "height": 720
+  },
+  "graphics": {
+    "backend": "Direct3D11",
+    "clearColor": [0.035, 0.055, 0.085, 1.0]
+  }
+}
