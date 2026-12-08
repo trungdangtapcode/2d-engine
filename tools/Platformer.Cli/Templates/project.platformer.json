@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "title": "Bridge Run",
+  "width": 960,
+  "height": 540,
+  "backend": "Direct3D11",
+  "scene": "Scenes/Bridge.level.json",
+  "playerSprite": "Assets/Textures/player.png",
+  "followPlayer": true
+}
