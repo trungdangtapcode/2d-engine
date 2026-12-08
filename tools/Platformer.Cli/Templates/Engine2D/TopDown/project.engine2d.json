@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "name": "Relic Rooms",
+  "startupScene": "main",
+  "scenes": [
+    {
+      "id": "main",
+      "name": "Relic Rooms",
+      "path": "Scenes/Main.scene.json"
+    }
+  ],
+  "assetRoot": "Assets",
+  "window": {
+    "title": "Relic Rooms",
+    "width": 1280,
+    "height": 720
+  },
+  "graphics": {
+    "backend": "Direct3D11",
+    "clearColor": [0.045, 0.05, 0.065, 1.0]
+  }
+}

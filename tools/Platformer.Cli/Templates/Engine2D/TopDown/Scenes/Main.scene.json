@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "name": "Relic Rooms",
+  "size": { "x": 1280, "y": 720 },
+  "physics": {
+    "gravity": { "x": 0, "y": 0 },
+    "pixelsPerMeter": 100,
+    "fixedStepSeconds": 0.0166667,
+    "substeps": 4
+  },
+  "activeCameraEntityId": "camera",
+  "entities": [
+    {
+      "id": "camera",
+      "name": "Follow Camera",
+      "enabled": true,
+      "position": { "x": 640, "y": 360 },
+      "size": { "x": 1, "y": 1 },
+      "rotationRadians": 0,
+      "camera": {
+        "zoom": 1,
+        "followEntityId": "player",
+        "followOffset": { "x": 0, "y": 0 }
+      }
+    },
+    {
+      "id": "player",
+      "name": "Explorer",
+      "enabled": true,
+      "position": { "x": 120, "y": 360 },
+      "size": { "x": 36, "y": 36 },
+      "rotationRadians": 0,
+      "sprite": { "assetPath": "Assets/Textures/player.png", "tint": { "x": 0.3, "y": 0.78, "z": 1, "w": 1 }, "layer": 10 },
+      "rigidbody": { "bodyType": "dynamic", "linearVelocity": { "x": 0, "y": 0 }, "gravityScale": 0, "fixedRotation": true, "linearDamping": 5 },
+      "circleCollider": { "isTrigger": false, "radius": 18, "offset": { "x": 0, "y": 0 }, "density": 1, "friction": 0.3, "restitution": 0 },
+      "script": { "typeId": "topdown.player", "properties": { "moveSpeed": 240 } }
+    },
+    {
+      "id": "north-wall",
+      "name": "North Wall",
+      "enabled": true,
+      "position": { "x": 640, "y": 80 },
+      "size": { "x": 1120, "y": 48 },
+      "rotationRadians": 0,
+      "sprite": { "assetPath": "Assets/Textures/solid.png", "tint": { "x": 0.27, "y": 0.31, "z": 0.39, "w": 1 }, "layer": 0 },
+      "rigidbody": { "bodyType": "static", "linearVelocity": { "x": 0, "y": 0 }, "gravityScale": 0, "fixedRotation": true, "linearDamping": 0 },
+      "boxCollider": { "isTrigger": false, "size": null, "offset": { "x": 0, "y": 0 }, "density": 1, "friction": 0.4, "restitution": 0 }
+    },
+    {
+      "id": "south-wall",
+      "name": "South Wall",
+      "enabled": true,
+      "position": { "x": 640, "y": 640 },
+      "size": { "x": 1120, "y": 48 },
+      "rotationRadians": 0,
+      "sprite": { "assetPath": "Assets/Textures/solid.png", "tint": { "x": 0.27, "y": 0.31, "z": 0.39, "w": 1 }, "layer": 0 },
+      "rigidbody": { "bodyType": "static", "linearVelocity": { "x": 0, "y": 0 }, "gravityScale": 0, "fixedRotation": true, "linearDamping": 0 },
+      "boxCollider": { "isTrigger": false, "size": null, "offset": { "x": 0, "y": 0 }, "density": 1, "friction": 0.4, "restitution": 0 }
+    },
+    {
+      "id": "west-wall",
+      "name": "West Wall",
+      "enabled": true,
+      "position": { "x": 80, "y": 360 },
+      "size": { "x": 48, "y": 600 },
+      "rotationRadians": 0,
+      "sprite": { "assetPath": "Assets/Textures/solid.png", "tint": { "x": 0.27, "y": 0.31, "z": 0.39, "w": 1 }, "layer": 0 },
+      "rigidbody": { "bodyType": "static", "linearVelocity": { "x": 0, "y": 0 }, "gravityScale": 0, "fixedRotation": true, "linearDamping": 0 },
+      "boxCollider": { "isTrigger": false, "size": null, "offset": { "x": 0, "y": 0 }, "density": 1, "friction": 0.4, "restitution": 0 }
+    },
+    {
+      "id": "east-wall",
+      "name": "East Wall",
+      "enabled": true,
+      "position": { "x": 1200, "y": 360 },
+      "size": { "x": 48, "y": 600 },
+      "rotationRadians": 0,
+      "sprite": { "assetPath": "Assets/Textures/solid.png", "tint": { "x": 0.27, "y": 0.31, "z": 0.39, "w": 1 }, "layer": 0 },
+      "rigidbody": { "bodyType": "static", "linearVelocity": { "x": 0, "y": 0 }, "gravityScale": 0, "fixedRotation": true, "linearDamping": 0 },
+      "boxCollider": { "isTrigger": false, "size": null, "offset": { "x": 0, "y": 0 }, "density": 1, "friction": 0.4, "restitution": 0 }
+    },
+    {
+      "id": "divider-north",
+      "name": "North Divider",
+      "enabled": true,
+      "position": { "x": 560, "y": 210 },
+      "size": { "x": 48, "y": 220 },
+      "rotationRadians": 0,
+      "sprite": { "assetPath": "Assets/Textures/solid.png", "tint": { "x": 0.22, "y": 0.25, "z": 0.31, "w": 1 }, "layer": 1 },
+      "rigidbody": { "bodyType": "static", "linearVelocity": { "x": 0, "y": 0 }, "gravityScale": 0, "fixedRotation": true, "linearDamping": 0 },
+      "boxCollider": { "isTrigger": false, "size": null, "offset": { "x": 0, "y": 0 }, "density": 1, "friction": 0.4, "restitution": 0 }
+    },
+    {
+      "id": "divider-south",
+      "name": "South Divider",
+      "enabled": true,
+      "position": { "x": 760, "y": 510 },
+      "size": { "x": 48, "y": 220 },
+      "rotationRadians": 0,
+      "sprite": { "assetPath": "Assets/Textures/solid.png", "tint": { "x": 0.22, "y": 0.25, "z": 0.31, "w": 1 }, "layer": 1 },
+      "rigidbody": { "bodyType": "static", "linearVelocity": { "x": 0, "y": 0 }, "gravityScale": 0, "fixedRotation": true, "linearDamping": 0 },
+      "boxCollider": { "isTrigger": false, "size": null, "offset": { "x": 0, "y": 0 }, "density": 1, "friction": 0.4, "restitution": 0 }
+    },
+    {
+      "id": "relic-a",
+      "name": "Relic A",
+      "enabled": true,
+      "position": { "x": 380, "y": 180 },
+      "size": { "x": 26, "y": 26 },
+      "rotationRadians": 0,
+      "sprite": { "assetPath": "Assets/Textures/solid.png", "tint": { "x": 1, "y": 0.7, "z": 0.25, "w": 1 }, "layer": 2 },
+      "rigidbody": { "bodyType": "static", "linearVelocity": { "x": 0, "y": 0 }, "gravityScale": 0, "fixedRotation": true, "linearDamping": 0 },
+      "circleCollider": { "isTrigger": true, "radius": 18, "offset": { "x": 0, "y": 0 }, "density": 1, "friction": 0.3, "restitution": 0 },
+      "script": { "typeId": "topdown.relic", "properties": { "playerEntityId": "player", "value": 1 } }
+    },
+    {
+      "id": "relic-b",
+      "name": "Relic B",
+      "enabled": true,
+      "position": { "x": 910, "y": 180 },
+      "size": { "x": 26, "y": 26 },
+      "rotationRadians": 0,
+      "sprite": { "assetPath": "Assets/Textures/solid.png", "tint": { "x": 1, "y": 0.7, "z": 0.25, "w": 1 }, "layer": 2 },
+      "rigidbody": { "bodyType": "static", "linearVelocity": { "x": 0, "y": 0 }, "gravityScale": 0, "fixedRotation": true, "linearDamping": 0 },
+      "circleCollider": { "isTrigger": true, "radius": 18, "offset": { "x": 0, "y": 0 }, "density": 1, "friction": 0.3, "restitution": 0 },
+      "script": { "typeId": "topdown.relic", "properties": { "playerEntityId": "player", "value": 1 } }
+    },
+    {
+      "id": "relic-c",
+      "name": "Relic C",
+      "enabled": true,
+      "position": { "x": 930, "y": 540 },
+      "size": { "x": 26, "y": 26 },
+      "rotationRadians": 0,
+      "sprite": { "assetPath": "Assets/Textures/solid.png", "tint": { "x": 1, "y": 0.7, "z": 0.25, "w": 1 }, "layer": 2 },
+      "rigidbody": { "bodyType": "static", "linearVelocity": { "x": 0, "y": 0 }, "gravityScale": 0, "fixedRotation": true, "linearDamping": 0 },
+      "circleCollider": { "isTrigger": true, "radius": 18, "offset": { "x": 0, "y": 0 }, "density": 1, "friction": 0.3, "restitution": 0 },
+      "script": { "typeId": "topdown.relic", "properties": { "playerEntityId": "player", "value": 1 } }
+    },
+    {
+      "id": "exit",
+      "name": "Exit",
+      "enabled": true,
+      "position": { "x": 1110, "y": 360 },
+      "size": { "x": 52, "y": 72 },
+      "rotationRadians": 0,
+      "sprite": { "assetPath": "Assets/Textures/solid.png", "tint": { "x": 0.25, "y": 0.9, "z": 0.5, "w": 0.85 }, "layer": 3 },
+      "rigidbody": { "bodyType": "static", "linearVelocity": { "x": 0, "y": 0 }, "gravityScale": 0, "fixedRotation": true, "linearDamping": 0 },
+      "boxCollider": { "isTrigger": true, "size": null, "offset": { "x": 0, "y": 0 }, "density": 1, "friction": 0.3, "restitution": 0 },
+      "script": { "typeId": "topdown.exit", "properties": { "playerEntityId": "player", "requiredRelics": 3 } }
+    }
+  ]
+}
