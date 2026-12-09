@@ -1,0 +1,5 @@
+The Ball Lab ball texture is *Basketball (U+1F3C0)* by OpenMoji contributors.
+Source: OpenMoji 16.0.0, 72 x 72 color PNG:
+https://github.com/hfg-gmuend/openmoji/blob/66e17da0f2d4347f64ee9d78c367fc5234283863/color/72x72/1F3C0.png
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
