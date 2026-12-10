@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "Box2D.NET": {
+        "type": "Transitive",
+        "resolved": "3.1.654",
+        "contentHash": "Sh43ZKml3BPnhGD9FzvHfBLcLR1LDUN1iMJnnX2dJJam15+DG2nLRezPlxjdXWfrskg0wEJpgdNVEkNnHx9wwA=="
+      },
+      "engine2d.core": {
+        "type": "Project",
+        "dependencies": {
+          "Box2D.NET": "[3.1.654, 3.1.654]"
+        }
+      }
+    },
+    "net10.0/win-x64": {}
+  }
+}
