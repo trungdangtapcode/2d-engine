@@ -1,7 +1,7 @@
 using System.Numerics;
 using System.Runtime.InteropServices;
 
-namespace Platformer.Graphics;
+namespace Engine2D.Graphics;
 
 public enum RendererBackend { Direct3D11, OpenGL }
 public enum TextureSampling { Nearest, Linear }

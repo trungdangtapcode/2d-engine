@@ -6,8 +6,8 @@ A C# game engine for 2D games, with a scene model, Box2D physics, attached C# sc
 | --- | --- |
 | [Engine2D.Core](core/Engine2D.Core/) | Scene serialization, entities, scripting, input actions, physics, and camera |
 | [Engine2D.Runtime](core/Engine2D.Runtime/) | Project manifests, native window integration, input capture, and game loop |
-| [Platformer.Graphics](core/Platformer.Graphics/) | Veldrid sprite renderer with Direct3D 11 and OpenGL |
-| [Platformer.Cli](tools/Platformer.Cli/) | Create, validate, run, and publish projects |
+| [Engine2D.Graphics](core/Engine2D.Graphics/) | Veldrid sprite renderer with Direct3D 11 and OpenGL |
+| [Engine2D.Cli](tools/Engine2D.Cli/) | Create, validate, run, and publish projects |
 
 ## Build and try a project
 
@@ -16,13 +16,25 @@ Use Windows x64 and the .NET 10 SDK specified in [global.json](global.json). Run
 ~~~powershell
 dotnet build .\2D-Engine.sln -c Release
 dotnet run --project .\checks\Engine2D.Checks -c Release
-$cli = '.\tools\Platformer.Cli'
+$cli = '.\tools\Engine2D.Cli'
 dotnet run --project $cli -- init .\Practice\MyGame empty
 dotnet run --project $cli -- validate .\Practice\MyGame
 dotnet run --project $cli -- build .\Practice\MyGame
 ~~~
 
-Open the generated project in Visual Studio Community or use the executable under its `Build/` folder. The CLI also provides the `bridge` and `topdown` presets.
+Open the generated project in Visual Studio Community or use the executable under its `Build/` folder.
+
+## Sample games
+
+| Project | What it demonstrates |
+| --- | --- |
+| [Bridge Run](tools/Engine2D.Cli/Templates/Engine2D/Bridge/) | Side-view platforming with jumping, collisions, and collectibles. Use `init <workspace> bridge`. |
+| [Relic Rooms](tools/Engine2D.Cli/Templates/Engine2D/TopDown/) | Top-down movement and trigger interactions. Use `init <workspace> topdown`. |
+| [Ball Lab](tutorial/engine2d-ball-lab/) | Rigid-body collisions, bounce, and mouse input. Follow the practice commands below. |
+
+All three use `project.engine2d.json`. Gameplay rules live in each project's C# scripts.
+
+For earlier coursework projects with `project.platformer.json`, use the original coursework tools. For an Engine2D platformer project, start with the `bridge` preset.
 
 - [Build the Ball Lab example](tutorial/engine2d-ball-lab/COMMANDS.md)
 - [Engine API and WinForms integration](core/ENGINE2D.md)

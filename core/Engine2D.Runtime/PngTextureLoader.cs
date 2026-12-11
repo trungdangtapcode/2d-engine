@@ -1,7 +1,7 @@
 using System.Drawing;
 using System.Drawing.Imaging;
 using System.Runtime.InteropServices;
-using Platformer.Graphics;
+using Engine2D.Graphics;
 
 namespace Engine2D.Runtime;
 
@@ -18,7 +18,7 @@ internal static class PngTextureLoader
         if (source.Width is < 1 or > 8192 || source.Height is < 1 or > 8192)
             throw new InvalidDataException("PNG dimensions must be between 1 and 8192 pixels.");
         using var bitmap = new Bitmap(source.Width, source.Height, PixelFormat.Format32bppArgb);
-        using (Graphics graphics = Graphics.FromImage(bitmap))
+        using (System.Drawing.Graphics graphics = System.Drawing.Graphics.FromImage(bitmap))
         {
             graphics.CompositingMode = System.Drawing.Drawing2D.CompositingMode.SourceCopy;
             graphics.DrawImage(source, new Rectangle(0, 0, bitmap.Width, bitmap.Height));

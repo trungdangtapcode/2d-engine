@@ -8,8 +8,7 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="../Engine2D.Core/Engine2D.Core.csproj" />
-    <ProjectReference Include="../Platformer.Graphics/Platformer.Graphics.csproj" />
+    <ProjectReference Include="../Engine2D.Graphics/Engine2D.Graphics.csproj" />
     <PackageReference Include="System.Drawing.Common" Version="[10.0.0]" />
-    <Compile Include="../Platformer.Runtime/GameWindow.cs" Link="Windows/GameWindow.cs" />
   </ItemGroup>
 </Project>

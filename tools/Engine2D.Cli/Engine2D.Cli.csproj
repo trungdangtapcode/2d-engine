@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Templates/Engine2D/**/*.cs" />
+    <EmbeddedResource Include="Templates/gitignore.txt" WithCulture="false"
+                      LogicalName="Engine2D.Template.gitignore.txt" />
+    <EmbeddedResource Include="Templates/Engine2D/Bridge/**/*" WithCulture="false"
+                      LogicalName="Engine2D.Template.Bridge.%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Templates/Engine2D/TopDown/**/*" WithCulture="false"
+                      LogicalName="Engine2D.Template.Topdown.%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Templates/Engine2D/Empty/**/*" WithCulture="false"
+                      LogicalName="Engine2D.Template.Empty.%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Notices/*"
+                      WithCulture="false" LogicalName="Engine2D.Notice.%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

@@ -1,13 +1,13 @@
-# IT008 Engine2D
+# Engine2D
 
 The Ball Lab guide walks through creating a workspace from an empty folder,
 adding a texture, wiring the scene and C# script, opening the project in
 Visual Studio Community, and publishing the standalone game.
 [Practice files](../tutorial/engine2d-ball-lab/).
 
-Engine2D is the general-purpose 2D runtime in the IT008 workspace. It loads a project manifest, scene JSON, image assets, and C# game scripts, then runs the project in a native Windows game window. The WinForms application is an editor that can be built over these project and scene APIs. It does not host the standalone game's window or frame loop.
+Engine2D loads a project manifest, scene JSON, image assets, and C# scripts, then runs the project in a native Windows game window. A Windows Forms editor can be built over the project and scene APIs.
 
-The existing `Platformer.*` projects remain available for the Bridge Run coursework and its earlier tutorial. Engine2D is a separate runtime path with a scene/entity model. A platform game and a top-down game are separate workspaces using the same engine services. Their controls, goals, and scoring rules live in their own C# scripts.
+Side-view and top-down games share the same engine. Each game defines its own controls, goals, and scoring in C# scripts.
 
 ## Project structure
 
@@ -261,7 +261,7 @@ flowchart LR
     Runtime --> Renderer[Veldrid renderer]
     Renderer --> D3D[Direct3D 11]
     Renderer --> GL[OpenGL]
-    CLI[Platformer.Cli] --> Workspace
+    CLI[Engine2D.Cli] --> Workspace
     CLI --> Runtime
 ```
 
@@ -270,7 +270,7 @@ flowchart LR
 The CLI offers named Engine2D presets. From the repository root:
 
 ```powershell
-$cli = (Resolve-Path .\tools\Platformer.Cli\Platformer.Cli.csproj).Path
+$cli = (Resolve-Path .\tools\Engine2D.Cli\Engine2D.Cli.csproj).Path
 $game = Join-Path (Get-Location).Path 'Practice\BridgeRun2D'
 dotnet run --project $cli -- init $game bridge
 ```
@@ -310,17 +310,6 @@ Bridge Run puts jumping, beacon collection, and the exit condition in its script
 WinForms belongs to the IT008 editor project. A course project can build forms for project selection, scene hierarchy, inspector, asset listing, script parameter editing, and play controls. The editor reads and writes the same manifest and scene files that the CLI and native runtime consume. It can use Core session creation for CPU-side scene checks without constructing a GPU viewport.
 
 The editor can remain a separate executable. Do not make the native game reference the WinForms assembly. An editor viewport may host a graphics surface using a WinForms panel, but that is an editor preview surface. The standalone game host remains the Runtime's native window.
-
-## Existing Platformer workflow
-
-The older `Platformer.Core`, `Platformer.Physics`, `Platformer.Graphics`, `Platformer.Workshop`, and `Platformer.Runtime` projects are still used by the original Bridge Run tutorial and WinForms exercises. The generic Engine2D path has distinct namespaces and projects. Existing coursework can continue using the original commands:
-
-```powershell
-$legacy = Join-Path (Get-Location).Path 'Practice\BridgeRunLegacy'
-dotnet run --project $cli -- init $legacy
-```
-
-The template choice keeps the old generated workspace reproducible while Engine2D projects evolve.
 
 ## Verification
 
