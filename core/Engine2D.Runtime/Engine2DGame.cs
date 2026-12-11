@@ -2,10 +2,10 @@ using System.Diagnostics;
 using System.Numerics;
 using System.Reflection;
 using Engine2D.Core;
-using Platformer.Graphics;
-using Platformer.Runtime.Windows;
+using Engine2D.Graphics;
+using Engine2D.Runtime.Windows;
 using CoreCamera2D = Engine2D.Core.Camera2D;
-using GraphicsCamera2D = Platformer.Graphics.Camera2D;
+using GraphicsCamera2D = Engine2D.Graphics.Camera2D;
 
 namespace Engine2D.Runtime;
 
@@ -149,10 +149,10 @@ public static class Engine2DGame
         IReadOnlyDictionary<string, Func<IGameScript>> factories = ResolveFactories(scriptFactories, scriptAssembly);
         using var session = new GameSession2D(authoredScene, factories, workspace.CreateInputActionMap());
         Engine2DGraphicsSettings graphics = workspace.Settings.Graphics;
-        Platformer.Graphics.RendererBackend backend = graphics.Backend switch
+        Engine2D.Graphics.RendererBackend backend = graphics.Backend switch
         {
-            nameof(Platformer.Graphics.RendererBackend.Direct3D11) => Platformer.Graphics.RendererBackend.Direct3D11,
-            nameof(Platformer.Graphics.RendererBackend.OpenGL) => Platformer.Graphics.RendererBackend.OpenGL,
+            nameof(Engine2D.Graphics.RendererBackend.Direct3D11) => Engine2D.Graphics.RendererBackend.Direct3D11,
+            nameof(Engine2D.Graphics.RendererBackend.OpenGL) => Engine2D.Graphics.RendererBackend.OpenGL,
             _ => throw new InvalidDataException($"Unknown graphics backend '{graphics.Backend}'.")
         };
         float[] rgba = graphics.ClearColor ?? throw new InvalidDataException("graphics.clearColor is required.");

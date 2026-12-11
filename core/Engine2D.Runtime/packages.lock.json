@@ -124,7 +124,7 @@
           "Box2D.NET": "[3.1.654, 3.1.654]"
         }
       },
-      "platformer.graphics": {
+      "engine2d.graphics": {
         "type": "Project",
         "dependencies": {
           "ppy.Veldrid": "[4.9.76-g3cdad6c06a, )"

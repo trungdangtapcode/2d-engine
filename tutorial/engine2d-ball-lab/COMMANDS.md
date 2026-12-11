@@ -7,7 +7,7 @@ Community after initialization when you want to inspect or edit the files.
 ## 1. Initialize the starter
 
 ```powershell
-$cli = (Resolve-Path '.\tools\Platformer.Cli\Platformer.Cli.csproj').Path
+$cli = (Resolve-Path '.\tools\Engine2D.Cli\Engine2D.Cli.csproj').Path
 $game = Join-Path (Get-Location).Path 'Practice\BallLab'
 dotnet --version
 dotnet run --project $cli -- init $game empty

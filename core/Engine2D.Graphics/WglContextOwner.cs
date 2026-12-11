@@ -1,7 +1,7 @@
 using System.ComponentModel;
 using System.Runtime.InteropServices;
 
-namespace Platformer.Graphics;
+namespace Engine2D.Graphics;
 
 /// <summary>Owns an OpenGL 3.3 WGL context for the private CS_OWNDC viewport window.</summary>
 internal sealed class WglContextOwner : IDisposable

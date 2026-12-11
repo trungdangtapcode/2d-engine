@@ -5,7 +5,7 @@ using Veldrid;
 using VDevice = Veldrid.GraphicsDevice;
 using VTexture = Veldrid.Texture;
 
-namespace Platformer.Graphics;
+namespace Engine2D.Graphics;
 
 /// <summary>GPU-backed ordered sprite renderer. Owns the Veldrid device it receives.</summary>
 internal sealed class VeldridSpriteRenderer : IDisposable

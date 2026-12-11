@@ -102,8 +102,8 @@ public sealed class Engine2DWorkspace
         if (project.Graphics is null) errors.Add("graphics settings are required.");
         else
         {
-            if (!string.Equals(project.Graphics.Backend, nameof(Platformer.Graphics.RendererBackend.Direct3D11), StringComparison.Ordinal) &&
-                !string.Equals(project.Graphics.Backend, nameof(Platformer.Graphics.RendererBackend.OpenGL), StringComparison.Ordinal))
+            if (!string.Equals(project.Graphics.Backend, nameof(Engine2D.Graphics.RendererBackend.Direct3D11), StringComparison.Ordinal) &&
+                !string.Equals(project.Graphics.Backend, nameof(Engine2D.Graphics.RendererBackend.OpenGL), StringComparison.Ordinal))
                 errors.Add("graphics.backend must be Direct3D11 or OpenGL.");
             float[]? color = project.Graphics.ClearColor;
             if (color is null || color.Length != 4)

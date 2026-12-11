@@ -22,4 +22,4 @@ Move with WASD or the arrow keys. Navigate around the stone walls, collect all t
 - `Scripts/RelicRooms.cs` contains the game's behavior; `Program.cs` registers scripts and provides headless verification.
 - `Assets/Textures/player.png` is the project-owned player sprite.
 
-Create the project with `dotnet run --project <path-to-Platformer.Cli.csproj> -- init <project-folder> topdown`. Run it with `dotnet run --project <path-to-Platformer.Cli.csproj> -- run <project-folder>`. Use `validate` in place of `run` to check content without opening a game window.
+Create the project with `dotnet run --project <path-to-Engine2D.Cli.csproj> -- init <project-folder> topdown`. Run it with `dotnet run --project <path-to-Engine2D.Cli.csproj> -- run <project-folder>`. Use `validate` in place of `run` to check content without opening a game window.

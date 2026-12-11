@@ -1,9 +1,9 @@
 using System.Numerics;
 using System.Runtime.InteropServices;
 using Engine2D.Core;
-using Platformer.Graphics;
-using Platformer.Runtime.Windows;
-using GraphicsCamera2D = Platformer.Graphics.Camera2D;
+using Engine2D.Graphics;
+using Engine2D.Runtime.Windows;
+using GraphicsCamera2D = Engine2D.Graphics.Camera2D;
 
 namespace Engine2D.Runtime;
 

@@ -3,7 +3,7 @@ using System.Runtime.InteropServices;
 using Veldrid;
 using Veldrid.OpenGL;
 
-namespace Platformer.Graphics;
+namespace Engine2D.Graphics;
 
 /// <summary>
 /// A GPU viewport child window for a WinForms Panel (or any native parent HWND).
@@ -188,7 +188,7 @@ public sealed class GraphicsViewport : IDisposable
 
     private static class WindowClass
     {
-        internal const string Name = "Platformer.Graphics.Viewport.v1";
+        internal const string Name = "Engine2D.Graphics.Viewport.v1";
         private const uint CsOwnDc = 0x0020;
         private static readonly Native.WindowProc Procedure = WndProc;
         private static readonly Dictionary<IntPtr, WeakReference<GraphicsViewport>> Owners = new();

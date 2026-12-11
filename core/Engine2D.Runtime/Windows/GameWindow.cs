@@ -1,7 +1,7 @@
 using System.ComponentModel;
 using System.Runtime.InteropServices;
 
-namespace Platformer.Runtime.Windows;
+namespace Engine2D.Runtime.Windows;
 
 /// <summary>
 /// Owns a top-level Win32 game window and its keyboard state. Create, pump, and dispose
@@ -36,7 +36,7 @@ public sealed class GameWindow : IDisposable
     private const uint IdcArrow = 32512;
 
     private static readonly string ClassName =
-        $"{typeof(GameWindow).Assembly.GetName().Name}.Platformer.Runtime.Windows.GameWindow.{Environment.ProcessId}";
+        $"{typeof(GameWindow).Assembly.GetName().Name}.Engine2D.Runtime.Windows.GameWindow.{Environment.ProcessId}";
     private static readonly WindowProcedure WindowProcedureDelegate = WindowProcedureImpl;
     private static readonly Lazy<ushort> RegisteredClass = new(RegisterWindowClass,
         LazyThreadSafetyMode.ExecutionAndPublication);
