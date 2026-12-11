@@ -1,6 +1,6 @@
 # Ball Lab commands
 
-Open PowerShell and run the blocks in order in the same window. Choose an
+Open PowerShell at this repository root and run the blocks in order in the same window. Choose an
 empty destination for `$game`. Open `MyGame.csproj` in Visual Studio
 Community after initialization when you want to inspect or edit the files.
 
