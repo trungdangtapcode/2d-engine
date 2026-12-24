@@ -25,7 +25,8 @@ internal static class Commands
             "starrelay" => "Engine2D.Sample.StarRelay/",
             "bridge" or "bridgerun" => "Engine2D.Sample.BridgeRun/",
             "topdown" or "relicrooms" => "Engine2D.Sample.RelicRooms/",
-            _ => throw new ArgumentException("Choose empty, balllab, starrelay, bridgerun (bridge) or relicrooms (topdown).", nameof(template))
+            "bellbound" => "Engine2D.Sample.Bellbound/",
+            _ => throw new ArgumentException("Choose empty, balllab, starrelay, bridgerun (bridge), relicrooms (topdown) or bellbound.", nameof(template))
         };
 
         string root = Path.GetFullPath(workspace);

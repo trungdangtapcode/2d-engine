@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "name": "Trail Map",
+  "size": { "x": 960, "y": 540 },
+  "activeCameraEntityId": "camera",
+  "physics": {
+    "gravity": { "x": 0, "y": 1500 }
+  },
+  "entities": [
+    {
+      "id": "camera",
+      "name": "Trail Camera",
+      "position": { "x": 480, "y": 270 },
+      "size": { "x": 1, "y": 1 },
+      "camera": {
+        "zoom": 1
+      }
+    },
+    {
+      "id": "sky",
+      "name": "Skyline",
+      "position": { "x": 0, "y": 0 },
+      "size": { "x": 960, "y": 540 },
+      "sprite": { "assetPath": "Assets/Sky0.png", "layer": -20 },
+      "parentId": "camera"
+    },
+    {
+      "id": "west",
+      "name": "Cliff west",
+      "position": { "x": 120, "y": 475.5 },
+      "size": { "x": 240, "y": 129 },
+      "sprite": { "assetPath": "Assets/Bank0-80.png", "layer": 0 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": { "isTrigger": false, "friction": 0 }
+    },
+    {
+      "id": "east",
+      "name": "Cliff east",
+      "position": { "x": 840, "y": 475.5 },
+      "size": { "x": 240, "y": 129 },
+      "sprite": { "assetPath": "Assets/Bank0-80.png", "layer": 0 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": { "isTrigger": false, "friction": 0 }
+    },
+    {
+      "id": "deco1",
+      "name": "Fir tree",
+      "position": { "x": 44, "y": 352 },
+      "size": { "x": 102, "y": 123 },
+      "sprite": { "assetPath": "Assets/Fir0.png", "layer": -3 }
+    },
+    {
+      "id": "deco2",
+      "name": "Wildflowers",
+      "position": { "x": 196, "y": 390 },
+      "size": { "x": 102, "y": 45 },
+      "sprite": { "assetPath": "Assets/Flowers0.png", "layer": -3 }
+    },
+    {
+      "id": "deco3",
+      "name": "Fir tree",
+      "position": { "x": 910, "y": 352 },
+      "size": { "x": 102, "y": 123 },
+      "sprite": { "assetPath": "Assets/Fir0.png", "layer": -3 }
+    },
+    {
+      "id": "deco4",
+      "name": "Wildflowers",
+      "position": { "x": 769, "y": 390 },
+      "size": { "x": 102, "y": 45 },
+      "sprite": { "assetPath": "Assets/Flowers0.png", "layer": -3 }
+    },
+    {
+      "id": "courier",
+      "name": "Courier",
+      "position": { "x": 128, "y": 348 },
+      "size": { "x": 108, "y": 126 },
+      "sprite": { "assetPath": "Assets/Hare0.png", "layer": 3 }
+    },
+    {
+      "id": "tower",
+      "name": "Summit bell",
+      "position": { "x": 850, "y": 324 },
+      "size": { "x": 128, "y": 176 },
+      "sprite": { "assetPath": "Assets/Bell.png", "layer": 3 }
+    },
+    {
+      "id": "banner",
+      "name": "Banner",
+      "position": { "x": 480, "y": 270 },
+      "size": { "x": 960, "y": 540 },
+      "sprite": { "assetPath": "Assets/Menu.png", "layer": 4 }
+    },
+    {
+      "id": "route0",
+      "name": "Sunlit Pass",
+      "position": { "x": 480, "y": 232 },
+      "size": { "x": 381, "y": 63 },
+      "sprite": { "assetPath": "Assets/Route0.png", "layer": 6 },
+      "script": {
+        "typeId": "engine2d.scene-button",
+        "properties": {
+          "targetSceneId": "pass1",
+          "inputActionName": "pass1",
+          "navigationOrder": 0,
+          "selectionEntityId": "pointer"
+        }
+      }
+    },
+    {
+      "id": "route1",
+      "name": "Amber Falls",
+      "position": { "x": 480, "y": 306 },
+      "size": { "x": 381, "y": 63 },
+      "sprite": { "assetPath": "Assets/Route1.png", "layer": 6 },
+      "script": {
+        "typeId": "engine2d.scene-button",
+        "properties": {
+          "targetSceneId": "pass2",
+          "inputActionName": "pass2",
+          "navigationOrder": 1,
+          "selectionEntityId": "pointer"
+        }
+      }
+    },
+    {
+      "id": "route2",
+      "name": "Moon Ridge",
+      "position": { "x": 480, "y": 380 },
+      "size": { "x": 381, "y": 63 },
+      "sprite": { "assetPath": "Assets/Route2.png", "layer": 6 },
+      "script": {
+        "typeId": "engine2d.scene-button",
+        "properties": {
+          "targetSceneId": "pass3",
+          "inputActionName": "pass3",
+          "navigationOrder": 2,
+          "selectionEntityId": "pointer"
+        }
+      }
+    },
+    {
+      "id": "pointer",
+      "name": "Selection",
+      "position": { "x": 480, "y": 232 },
+      "size": { "x": 441, "y": 69 },
+      "sprite": { "assetPath": "Assets/Pointer.png", "layer": 7 }
+    }
+  ]
+}

@@ -32,6 +32,7 @@ static int Help(int result)
           init <workspace> starrelay       Copy Star Relay
           init <workspace> bridgerun       Copy Bridge Run (alias: bridge)
           init <workspace> relicrooms      Copy Relic Rooms (alias: topdown)
+          init <workspace> bellbound       Copy Bellbound
           validate <workspace>             Build and check content without opening a window
           prepare-play <workspace>         Build and validate Debug for Workshop
           run <workspace>                  Build and launch the standalone game

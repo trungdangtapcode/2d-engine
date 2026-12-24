@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "name": "Delivered",
+  "size": { "x": 960, "y": 540 },
+  "activeCameraEntityId": "camera",
+  "physics": {
+    "gravity": { "x": 0, "y": 1500 }
+  },
+  "entities": [
+    {
+      "id": "camera",
+      "name": "Trail Camera",
+      "position": { "x": 480, "y": 270 },
+      "size": { "x": 1, "y": 1 },
+      "camera": {
+        "zoom": 1
+      }
+    },
+    {
+      "id": "sky",
+      "name": "Skyline",
+      "position": { "x": 0, "y": 0 },
+      "size": { "x": 960, "y": 540 },
+      "sprite": { "assetPath": "Assets/Sky2.png", "layer": -20 },
+      "parentId": "camera"
+    },
+    {
+      "id": "west",
+      "name": "Cliff west",
+      "position": { "x": 120, "y": 475.5 },
+      "size": { "x": 240, "y": 129 },
+      "sprite": { "assetPath": "Assets/Bank2-80.png", "layer": 0 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": { "isTrigger": false, "friction": 0 }
+    },
+    {
+      "id": "east",
+      "name": "Cliff east",
+      "position": { "x": 840, "y": 475.5 },
+      "size": { "x": 240, "y": 129 },
+      "sprite": { "assetPath": "Assets/Bank2-80.png", "layer": 0 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": { "isTrigger": false, "friction": 0 }
+    },
+    {
+      "id": "deco1",
+      "name": "Fir tree",
+      "position": { "x": 44, "y": 352 },
+      "size": { "x": 102, "y": 123 },
+      "sprite": { "assetPath": "Assets/Fir2.png", "layer": -3 }
+    },
+    {
+      "id": "deco2",
+      "name": "Wildflowers",
+      "position": { "x": 196, "y": 390 },
+      "size": { "x": 102, "y": 45 },
+      "sprite": { "assetPath": "Assets/Flowers2.png", "layer": -3 }
+    },
+    {
+      "id": "deco3",
+      "name": "Fir tree",
+      "position": { "x": 910, "y": 352 },
+      "size": { "x": 102, "y": 123 },
+      "sprite": { "assetPath": "Assets/Fir2.png", "layer": -3 }
+    },
+    {
+      "id": "deco4",
+      "name": "Wildflowers",
+      "position": { "x": 769, "y": 390 },
+      "size": { "x": 102, "y": 45 },
+      "sprite": { "assetPath": "Assets/Flowers2.png", "layer": -3 }
+    },
+    {
+      "id": "courier",
+      "name": "Courier",
+      "position": { "x": 128, "y": 348 },
+      "size": { "x": 108, "y": 126 },
+      "sprite": { "assetPath": "Assets/Hare0.png", "layer": 3 }
+    },
+    {
+      "id": "tower",
+      "name": "Summit bell",
+      "position": { "x": 850, "y": 324 },
+      "size": { "x": 128, "y": 176 },
+      "sprite": { "assetPath": "Assets/Bell.png", "layer": 3 }
+    },
+    {
+      "id": "banner",
+      "name": "Banner",
+      "position": { "x": 480, "y": 270 },
+      "size": { "x": 960, "y": 540 },
+      "sprite": { "assetPath": "Assets/Won.png", "layer": 4 }
+    },
+    {
+      "id": "back",
+      "name": "Return to map",
+      "position": { "x": 480, "y": 426 },
+      "size": { "x": 378, "y": 60 },
+      "sprite": { "assetPath": "Assets/Back.png", "layer": 6 },
+      "script": {
+        "typeId": "engine2d.scene-button",
+        "properties": {
+          "targetSceneId": "menu",
+          "inputActionName": "menu"
+        }
+      }
+    }
+  ]
+}

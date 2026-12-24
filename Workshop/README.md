@@ -46,7 +46,7 @@ Existing projects keep their source files on Open. To support rebinding, create 
 
 | Shortcut | Action |
 | --- | --- |
-| Ctrl+N | Create a project from Empty or one of four game samples. |
+| Ctrl+N | Create a project from Empty or one of five game samples. |
 | Ctrl+O | Open a game folder. |
 | Ctrl+S | Save the current scene. Apply Inspector changes first. |
 | Ctrl+Z | Undo the last scene edit. |

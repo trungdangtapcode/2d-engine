@@ -143,6 +143,26 @@ public sealed partial class WorkshopTests
         CheckLaunchModes(cli, CheckScenes(starRelay, copy));
 
     [TestMethod, TestCategory("Integration")]
+    public async Task BellboundCompletesAllThreePasses()
+    {
+        var start = new ProcessStartInfo("dotnet")
+        {
+            WorkingDirectory = Path.Combine(repo, "Samples", "Bellbound"),
+            ArgumentList = { "run", "--", "--verify-gameplay" },
+            UseShellExecute = false,
+            CreateNoWindow = true,
+            RedirectStandardOutput = true,
+            RedirectStandardError = true
+        };
+        using var process = Process.Start(start) ?? throw new InvalidOperationException("Cannot run the Bellbound replay.");
+        var output = process.StandardOutput.ReadToEndAsync();
+        var errors = process.StandardError.ReadToEndAsync();
+        await process.WaitForExitAsync();
+        Console.WriteLine(await output);
+        Assert.AreEqual(0, process.ExitCode, await errors);
+    }
+
+    [TestMethod, TestCategory("Integration")]
     public Task ValidationReportsMissingTextures() => CheckBallLab(checkPlay: false);
 
     [TestMethod, TestCategory("Integration")]

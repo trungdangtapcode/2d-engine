@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "name": "Bellbound",
+  "startupScene": "menu",
+  "scenes": [
+    {
+      "id": "menu",
+      "name": "Trail Map",
+      "path": "Scenes/Menu.scene.json"
+    },
+    {
+      "id": "pass1",
+      "name": "Sunlit Pass",
+      "path": "Scenes/Pass1.scene.json"
+    },
+    {
+      "id": "pass2",
+      "name": "Amber Falls",
+      "path": "Scenes/Pass2.scene.json"
+    },
+    {
+      "id": "pass3",
+      "name": "Moon Ridge",
+      "path": "Scenes/Pass3.scene.json"
+    },
+    {
+      "id": "won",
+      "name": "Delivered",
+      "path": "Scenes/Delivered.scene.json"
+    }
+  ],
+  "assetRoot": "Assets",
+  "window": {
+    "title": "Bellbound",
+    "width": 960,
+    "height": 540,
+    "closeOnEscape": true
+  },
+  "graphics": {
+    "backend": "Direct3D11",
+    "clearColor": [
+      0.08,
+      0.1,
+      0.22,
+      1
+    ]
+  },
+  "inputActions": {
+    "left": {
+      "keys": [
+        "A",
+        "Left"
+      ]
+    },
+    "right": {
+      "keys": [
+        "D",
+        "Right"
+      ]
+    },
+    "jump": {
+      "keys": [
+        "Space",
+        "Up"
+      ]
+    },
+    "restart": {
+      "keys": [
+        "R"
+      ]
+    },
+    "menu": {
+      "keys": [
+        "M"
+      ]
+    },
+    "up": {
+      "keys": [
+        "W",
+        "Up"
+      ]
+    },
+    "down": {
+      "keys": [
+        "S",
+        "Down"
+      ]
+    },
+    "confirm": {
+      "keys": [
+        "Enter",
+        "Space"
+      ]
+    },
+    "pass1": {
+      "keys": [
+        "Digit1"
+      ]
+    },
+    "pass2": {
+      "keys": [
+        "Digit2"
+      ]
+    },
+    "pass3": {
+      "keys": [
+        "Digit3"
+      ]
+    }
+  }
+}

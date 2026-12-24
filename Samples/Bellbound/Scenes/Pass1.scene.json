@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 1,
+  "name": "Sunlit Pass",
+  "size": { "x": 2280, "y": 540 },
+  "activeCameraEntityId": "camera",
+  "physics": {
+    "gravity": { "x": 0, "y": 1500 }
+  },
+  "entities": [
+    {
+      "id": "camera",
+      "name": "Trail Camera",
+      "position": { "x": 480, "y": 270 },
+      "size": { "x": 1, "y": 1 },
+      "camera": {
+        "zoom": 1
+      }
+    },
+    {
+      "id": "sky",
+      "name": "Skyline",
+      "position": { "x": 0, "y": 0 },
+      "size": { "x": 960, "y": 540 },
+      "sprite": { "assetPath": "Assets/Sky0.png", "layer": -20 },
+      "parentId": "camera"
+    },
+    {
+      "id": "left-wall",
+      "name": "Left limit",
+      "position": { "x": -12, "y": 270 },
+      "size": { "x": 24, "y": 540 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": { "isTrigger": false, "friction": 0 }
+    },
+    {
+      "id": "right-wall",
+      "name": "Right limit",
+      "position": { "x": 2292, "y": 270 },
+      "size": { "x": 24, "y": 540 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": { "isTrigger": false, "friction": 0 }
+    },
+    {
+      "id": "player",
+      "name": "Courier",
+      "position": { "x": 90, "y": 412 },
+      "size": { "x": 54, "y": 63 },
+      "sprite": { "assetPath": "Assets/Hare0.png", "layer": 10 },
+      "rigidbody": { "bodyType": "dynamic", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": false,
+        "friction": 0,
+        "size": { "x": 32, "y": 54 },
+        "offset": { "x": 0, "y": 4 }
+      },
+      "script": {
+        "typeId": "bell.runner",
+        "properties": {
+          "speed": 320,
+          "jumpSpeed": 630,
+          "menuScene": "menu"
+        }
+      }
+    },
+    {
+      "id": "bank0",
+      "name": "Cliff bank0",
+      "position": { "x": 300, "y": 492 },
+      "size": { "x": 600, "y": 96 },
+      "sprite": { "assetPath": "Assets/Bank0-200.png", "layer": 0 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": { "isTrigger": false, "friction": 0 }
+    },
+    {
+      "id": "decof0",
+      "name": "Wildflowers",
+      "position": { "x": 552, "y": 423 },
+      "size": { "x": 102, "y": 45 },
+      "sprite": { "assetPath": "Assets/Flowers0.png", "layer": -3 }
+    },
+    {
+      "id": "decop0",
+      "name": "Fir tree",
+      "position": { "x": 54, "y": 385 },
+      "size": { "x": 102, "y": 123 },
+      "sprite": { "assetPath": "Assets/Fir0.png", "layer": -3 }
+    },
+    {
+      "id": "coin1",
+      "name": "Coin 1",
+      "position": { "x": 171, "y": 409 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "coin2",
+      "name": "Coin 2",
+      "position": { "x": 222, "y": 409 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "coin3",
+      "name": "Coin 3",
+      "position": { "x": 273, "y": 409 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "crate",
+      "name": "Star crate",
+      "position": { "x": 268, "y": 294 },
+      "size": { "x": 48, "y": 48 },
+      "sprite": { "assetPath": "Assets/Crate.png", "layer": 3 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": { "isTrigger": false, "friction": 0 },
+      "groups": [ "crates" ]
+    },
+    {
+      "id": "bank1",
+      "name": "Cliff bank1",
+      "position": { "x": 924, "y": 480 },
+      "size": { "x": 420, "y": 120 },
+      "sprite": { "assetPath": "Assets/Bank0-140.png", "layer": 0 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": { "isTrigger": false, "friction": 0 }
+    },
+    {
+      "id": "decof1",
+      "name": "Wildflowers",
+      "position": { "x": 1086, "y": 399 },
+      "size": { "x": 102, "y": 45 },
+      "sprite": { "assetPath": "Assets/Flowers0.png", "layer": -3 }
+    },
+    {
+      "id": "decop1",
+      "name": "Fir tree",
+      "position": { "x": 768, "y": 361 },
+      "size": { "x": 102, "y": 123 },
+      "sprite": { "assetPath": "Assets/Fir0.png", "layer": -3 }
+    },
+    {
+      "id": "coin4",
+      "name": "Coin 4",
+      "position": { "x": 619, "y": 332 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "coin5",
+      "name": "Coin 5",
+      "position": { "x": 657, "y": 317 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "coin6",
+      "name": "Coin 6",
+      "position": { "x": 695, "y": 332 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "beetle1",
+      "name": "Patrol 1",
+      "position": { "x": 919.8, "y": 401 },
+      "size": { "x": 54, "y": 39 },
+      "sprite": { "assetPath": "Assets/Beetle0.png", "layer": 5 },
+      "rigidbody": { "bodyType": "kinematic", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": false,
+        "friction": 0,
+        "size": { "x": 46, "y": 36 }
+      },
+      "groups": [ "beetles" ],
+      "script": {
+        "typeId": "bell.beetle",
+        "properties": {
+          "radius": 54.6,
+          "speed": 44
+        }
+      }
+    },
+    {
+      "id": "perch",
+      "groups": [ "ledges" ],
+      "name": "High trail",
+      "position": { "x": 924, "y": 321 },
+      "size": { "x": 192, "y": 36 },
+      "sprite": { "assetPath": "Assets/Step0.png", "layer": 2 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": false,
+        "friction": 0,
+        "size": { "x": 192, "y": 23 }
+      }
+    },
+    {
+      "id": "coin7",
+      "name": "Coin 7",
+      "position": { "x": 864, "y": 265 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "coin8",
+      "name": "Coin 8",
+      "position": { "x": 924, "y": 265 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "coin9",
+      "name": "Coin 9",
+      "position": { "x": 984, "y": 265 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "bank2",
+      "name": "Cliff bank2",
+      "position": { "x": 1434, "y": 465 },
+      "size": { "x": 360, "y": 150 },
+      "sprite": { "assetPath": "Assets/Bank0-120.png", "layer": 0 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": { "isTrigger": false, "friction": 0 }
+    },
+    {
+      "id": "decof2",
+      "name": "Wildflowers",
+      "position": { "x": 1566, "y": 369 },
+      "size": { "x": 102, "y": 45 },
+      "sprite": { "assetPath": "Assets/Flowers0.png", "layer": -3 }
+    },
+    {
+      "id": "decop2",
+      "name": "Fir tree",
+      "position": { "x": 1308, "y": 331 },
+      "size": { "x": 102, "y": 123 },
+      "sprite": { "assetPath": "Assets/Fir0.png", "layer": -3 }
+    },
+    {
+      "id": "coin10",
+      "name": "Coin 10",
+      "position": { "x": 1156, "y": 302 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "coin11",
+      "name": "Coin 11",
+      "position": { "x": 1194, "y": 287 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "coin12",
+      "name": "Coin 12",
+      "position": { "x": 1232, "y": 302 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "beetle2",
+      "name": "Patrol 2",
+      "position": { "x": 1430.4, "y": 371 },
+      "size": { "x": 54, "y": 39 },
+      "sprite": { "assetPath": "Assets/Beetle0.png", "layer": 5 },
+      "rigidbody": { "bodyType": "kinematic", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": false,
+        "friction": 0,
+        "size": { "x": 46, "y": 36 }
+      },
+      "groups": [ "beetles" ],
+      "script": {
+        "typeId": "bell.beetle",
+        "properties": {
+          "radius": 46.8,
+          "speed": 44
+        }
+      }
+    },
+    {
+      "id": "bank3",
+      "name": "Cliff bank3",
+      "position": { "x": 2010, "y": 492 },
+      "size": { "x": 540, "y": 96 },
+      "sprite": { "assetPath": "Assets/Bank0-180.png", "layer": 0 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": { "isTrigger": false, "friction": 0 }
+    },
+    {
+      "id": "decof3",
+      "name": "Wildflowers",
+      "position": { "x": 2232, "y": 423 },
+      "size": { "x": 102, "y": 45 },
+      "sprite": { "assetPath": "Assets/Flowers0.png", "layer": -3 }
+    },
+    {
+      "id": "decop3",
+      "name": "Fir tree",
+      "position": { "x": 1794, "y": 385 },
+      "size": { "x": 102, "y": 123 },
+      "sprite": { "assetPath": "Assets/Fir0.png", "layer": -3 }
+    },
+    {
+      "id": "coin13",
+      "name": "Coin 13",
+      "position": { "x": 1639, "y": 302 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "coin14",
+      "name": "Coin 14",
+      "position": { "x": 1677, "y": 287 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "coin15",
+      "name": "Coin 15",
+      "position": { "x": 1715, "y": 302 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "beetle3",
+      "name": "Patrol 3",
+      "position": { "x": 1908, "y": 425 },
+      "size": { "x": 54, "y": 39 },
+      "sprite": { "assetPath": "Assets/Beetle0.png", "layer": 5 },
+      "rigidbody": { "bodyType": "kinematic", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": false,
+        "friction": 0,
+        "size": { "x": 46, "y": 36 }
+      },
+      "groups": [ "beetles" ],
+      "script": {
+        "typeId": "bell.beetle",
+        "properties": {
+          "radius": 55,
+          "speed": 50
+        }
+      }
+    },
+    {
+      "id": "coin16",
+      "name": "Coin 16",
+      "position": { "x": 2096, "y": 406 },
+      "size": { "x": 33, "y": 38 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 4 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 30, "y": 34 }
+      },
+      "groups": [ "coins" ],
+      "script": { "typeId": "bell.coin" }
+    },
+    {
+      "id": "exit",
+      "name": "Summit bell",
+      "position": { "x": 2191, "y": 378 },
+      "size": { "x": 96, "y": 132 },
+      "sprite": { "assetPath": "Assets/Bell.png", "layer": 3 },
+      "rigidbody": { "bodyType": "static", "fixedRotation": true },
+      "boxCollider": {
+        "isTrigger": true,
+        "friction": 0,
+        "size": { "x": 62, "y": 115 }
+      },
+      "script": {
+        "typeId": "bell.exit",
+        "properties": {
+          "playerId": "player",
+          "nextScene": "pass2"
+        }
+      }
+    },
+    {
+      "id": "title",
+      "name": "Route name",
+      "position": { "x": 0, "y": -227 },
+      "size": { "x": 306, "y": 51 },
+      "sprite": { "assetPath": "Assets/Stage0.png", "layer": 20 },
+      "parentId": "camera"
+    },
+    {
+      "id": "panel",
+      "name": "Pouch",
+      "position": { "x": -350, "y": -228 },
+      "size": { "x": 213, "y": 45 },
+      "sprite": { "assetPath": "Assets/Hud.png", "layer": 20 },
+      "parentId": "camera"
+    },
+    {
+      "id": "life0",
+      "name": "Heart 1",
+      "position": { "x": -431, "y": -228 },
+      "size": { "x": 30, "y": 28 },
+      "sprite": { "assetPath": "Assets/Heart0.png", "layer": 21 },
+      "parentId": "camera",
+      "groups": [ "hearts" ]
+    },
+    {
+      "id": "life1",
+      "name": "Heart 2",
+      "position": { "x": -396, "y": -228 },
+      "size": { "x": 30, "y": 28 },
+      "sprite": { "assetPath": "Assets/Heart0.png", "layer": 21 },
+      "parentId": "camera",
+      "groups": [ "hearts" ]
+    },
+    {
+      "id": "life2",
+      "name": "Heart 3",
+      "position": { "x": -361, "y": -228 },
+      "size": { "x": 30, "y": 28 },
+      "sprite": { "assetPath": "Assets/Heart0.png", "layer": 21 },
+      "parentId": "camera",
+      "groups": [ "hearts" ]
+    },
+    {
+      "id": "gold",
+      "name": "Coin symbol",
+      "position": { "x": -320, "y": -228 },
+      "size": { "x": 25, "y": 29 },
+      "sprite": { "assetPath": "Assets/Coin0.png", "layer": 21 },
+      "parentId": "camera"
+    },
+    {
+      "id": "tens",
+      "name": "Tens",
+      "position": { "x": -289, "y": -228 },
+      "size": { "x": 21, "y": 27 },
+      "sprite": { "assetPath": "Assets/Digit0.png", "layer": 21 },
+      "parentId": "camera",
+      "groups": [
+        "score",
+        "tens"
+      ]
+    },
+    {
+      "id": "ones",
+      "name": "Ones",
+      "position": { "x": -267, "y": -228 },
+      "size": { "x": 21, "y": 27 },
+      "sprite": { "assetPath": "Assets/Digit0.png", "layer": 21 },
+      "parentId": "camera",
+      "groups": [ "score" ]
+    },
+    {
+      "id": "help",
+      "name": "Controls",
+      "position": { "x": 0, "y": 242 },
+      "size": { "x": 708, "y": 45 },
+      "sprite": { "assetPath": "Assets/Help.png", "layer": 20 },
+      "parentId": "camera"
+    },
+    {
+      "id": "lost",
+      "name": "Try again",
+      "position": { "x": 0, "y": 0 },
+      "size": { "x": 960, "y": 540 },
+      "sprite": { "assetPath": "Assets/Lost.png", "layer": 30 },
+      "parentId": "camera",
+      "enabled": false,
+      "groups": [ "game-over" ]
+    }
+  ]
+}

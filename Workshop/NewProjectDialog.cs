@@ -30,7 +30,8 @@ internal sealed class NewProjectDialog : Form
             new ProjectPreset("Ball Lab", "balllab"),
             new ProjectPreset("Star Relay", "starrelay"),
             new ProjectPreset("Bridge Run", "bridgerun"),
-            new ProjectPreset("Relic Rooms", "relicrooms")
+            new ProjectPreset("Relic Rooms", "relicrooms"),
+            new ProjectPreset("Bellbound", "bellbound")
         ]);
         preset.SelectedIndex = 0;
         var choose = new Button { Text = "Browse…", AutoSize = true };
