@@ -13,9 +13,9 @@ static class Program
         if (args is ["--script-validate", var assembly, var typeId, var valuesFile])
             return ScriptMetadataProbe.Validate(assembly, typeId, valuesFile);
 
-        // To customize application configuration such as set high DPI settings or default font,
-        // see https://aka.ms/applicationconfiguration.
         ApplicationConfiguration.Initialize();
+        if (!SystemInformation.HighContrast)
+            Application.SetColorMode(SystemColorMode.Dark);
         Application.Run(new MainForm());
         return 0;
     }

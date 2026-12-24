@@ -10,6 +10,7 @@ public partial class MainForm : Form
     public MainForm()
     {
         InitializeComponent();
+        WorkshopTheme.Apply(this);
         UpdateToolBar();
         cmbSpace.SelectedIndex = 0;
         treeEntities.ImageList = HierarchyIcons();

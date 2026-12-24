@@ -36,18 +36,10 @@ public partial class MainForm
     private void UpdateToolBar()
     {
         toolBar.Enabled = !busy && view != null && boundCamera is null;
-        void Mark(Button button, SceneTool choice)
-        {
-            bool active = tool == choice;
-            button.BackColor = active ? SystemColors.Highlight : SystemColors.Control;
-            button.ForeColor = active ? SystemColors.HighlightText : SystemColors.ControlText;
-            button.FlatAppearance.MouseOverBackColor = active ? SystemColors.Highlight : SystemColors.ControlLightLight;
-            button.FlatAppearance.MouseDownBackColor = active ? SystemColors.Highlight : SystemColors.ControlLight;
-        }
-        Mark(btnSelect, SceneTool.Select);
-        Mark(btnMove, SceneTool.Move);
-        Mark(btnRotate, SceneTool.Rotate);
-        Mark(btnResize, SceneTool.Resize);
+        WorkshopTheme.StyleTool(btnSelect, tool == SceneTool.Select);
+        WorkshopTheme.StyleTool(btnMove, tool == SceneTool.Move);
+        WorkshopTheme.StyleTool(btnRotate, tool == SceneTool.Rotate);
+        WorkshopTheme.StyleTool(btnResize, tool == SceneTool.Resize);
         UpdateToolHint();
     }
 
