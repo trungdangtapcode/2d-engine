@@ -13,7 +13,6 @@
   <a href="core/Engine2D.Graphics/Engine2D.Graphics.csproj"><img src="docs/readme/tech/veldrid.svg" alt="Veldrid" height="28"></a>
   <a href="Workshop/MainForm.View.cs"><img src="docs/readme/tech/direct3d.svg" alt="Direct3D 11" height="28"></a>
   <a href="core/Engine2D.Graphics/WglContextOwner.cs"><img src="docs/readme/tech/opengl.svg" alt="OpenGL" height="28"></a>
-  <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e94c0310-13ee-4f0a-89ef-35d30ccded81" />
 </p>
 
 <p align="center">
@@ -29,6 +28,9 @@
 </p>
 
 **Workshop** lets you place sprites, edit colliders and cameras, and attach C# scripts to scenes or entities. Play a single level while you edit it, or start the full game from its menu. Both use the same scene files and runtime.
+
+
+  <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e94c0310-13ee-4f0a-89ef-35d30ccded81" />
 
 ## Workshop demo
 
