@@ -6,4 +6,14 @@
   <ItemGroup>
     <ProjectReference Include="../../Workshop/Workshop.csproj" />
   </ItemGroup>
+  <Import Project="../MSTest.props" />
+  <ItemGroup>
+    <None Include="../Fixtures/BallLab/Scenes/Main.scene.json" Link="Fixtures/BallLab/Scenes/Main.scene.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../Samples/BallLab/MyGame.csproj;../../Samples/BallLab/Program.cs;../../Samples/BallLab/project.engine2d.json;../../Samples/BallLab/packages.lock.json"
+          Link="Fixtures/BallLab/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../Samples/BallLab/Scripts/BallController.cs;../../Samples/BallLab/Scripts/Goal.cs"
+          Link="Fixtures/BallLab/Scripts/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../Samples/BallLab/Assets/Textures/ball.png;../../Samples/BallLab/Assets/Textures/ASSET-LICENSE.txt"
+          Link="Fixtures/BallLab/Assets/Textures/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
 </Project>

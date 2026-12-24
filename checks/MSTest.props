@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <IsTestProject>true</IsTestProject>
+    <IsPackable>false</IsPackable>
+    <!-- The existing console entry points also run these checks outside Test Explorer. -->
+    <GenerateProgramFile>false</GenerateProgramFile>
+    <EnableMSTestRunner>false</EnableMSTestRunner>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="[18.10.0]" PrivateAssets="all" />
+    <PackageReference Include="MSTest.TestAdapter" Version="[4.0.2]" PrivateAssets="all" />
+    <PackageReference Include="MSTest.TestFramework" Version="[4.0.2]" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

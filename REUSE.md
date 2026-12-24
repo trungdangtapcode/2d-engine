@@ -1,5 +1,10 @@
 # Dependencies and provenance
 
+The three projects under `checks/` use [MSTest 4.0.2](https://github.com/microsoft/testfx/tree/88c9fc53a3b4f0fdf6b29a54e0e9f39dd44d9ede)
+(framework and adapter) and [Microsoft.NET.Test.Sdk 18.10.0](https://github.com/microsoft/vstest/tree/5b0c2fc69de12eb4383a7b6b38acab164a2f68fb)
+for discovery, execution and debugging in Visual Studio Test Explorer. Both are MIT-licensed.
+These references are private to the check projects.
+
 T19 adapts the gesture lifecycle, rotated handle geometry and cursor selection from
 Ember Studio's `ViewportGizmo.cs`, `EditorViewModel.Dragging.cs` and
 `ViewportCursorPolicy.cs` in the parent repository. Workshop keeps its own

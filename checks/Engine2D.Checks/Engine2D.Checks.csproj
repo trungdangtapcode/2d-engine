@@ -8,4 +8,5 @@
   <ItemGroup>
     <ProjectReference Include="../../core/Engine2D.Core/Engine2D.Core.csproj" />
   </ItemGroup>
+  <Import Project="../MSTest.props" />
 </Project>
