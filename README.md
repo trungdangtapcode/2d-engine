@@ -124,12 +124,23 @@ Move Goal to the other side of the room, click **Apply → Save**, then play aga
 
 Workshop uses **Direct3D 11** for the Scene viewport. The player reads its graphics backend from the game manifest. During Play, the player runs in a separate process and simulates a copy of the scene. Stop returns you to the saved design.
 
+## Run tests in Visual Studio
+
+1. Open `2D-Engine.sln`, let NuGet restore the packages and build the solution with **Ctrl+Shift+B**.
+2. Open **Test → Test Explorer**. Group by **Project** to see `Engine2D.Checks`, `Workshop.Checks` and `BallLab.PointerProbe`.
+3. Choose **Run All Tests**, or right-click a test and choose **Debug** to step through it with breakpoints.
+
+For a quick run, [filter by trait](https://learn.microsoft.com/en-us/visualstudio/test/run-unit-tests-with-test-explorer#search-and-filter-the-test-list) to exclude `Integration`, then run the visible tests. The integration tests compile temporary game copies under `Practice/`, check scene launch and validate Release exports. They take longer and run project code. Run them in a trusted checkout.
+
+The Ball Lab tests use the [reference scene](checks/Fixtures/BallLab/Scenes/Main.scene.json) with the sample's real scripts. To test a scene you edited in Workshop, run the pointer probe with your project folder as shown below.
+
 <details>
-<summary><strong>Run the checks without opening a game window</strong></summary>
+<summary><strong>Run checks without opening a game window</strong></summary>
 
 ```powershell
-dotnet run --project .\checks\Engine2D.Checks -c Release
-dotnet run --project .\checks\Workshop.Checks -c Release -- . --scenes-only
+dotnet test .\2D-Engine.sln
+dotnet test .\2D-Engine.sln --filter "TestCategory!=Integration"
+dotnet run --project .\checks\BallLab.PointerProbe -- .\Samples\BallLab
 dotnet run --project .\Samples\StarRelay -c Release -- --verify-gameplay
 ```
 
