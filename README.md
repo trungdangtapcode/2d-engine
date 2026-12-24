@@ -64,6 +64,7 @@ Open any folder below in Workshop and click **Play Project**. To play directly i
 | [Ball Lab](Samples/BallLab/) | Click to push the ball into the green trigger. Press <kbd>R</kbd> to restart. | [Ball](Samples/BallLab/Scripts/BallController.cs) · [Goal](Samples/BallLab/Scripts/Goal.cs) | `balllab` |
 | [Bridge Run](Samples/BridgeRun/) | Jump between platforms, collect three beacons and reach the gate. | [Movement and triggers](Samples/BridgeRun/Scripts/BridgeGame.cs) | `bridgerun` |
 | [Relic Rooms](Samples/RelicRooms/) | Navigate a top-down maze, collect three relics and find the exit. | [Movement and pickups](Samples/RelicRooms/Scripts/RelicRooms.cs) | `relicrooms` |
+| [Bellbound](Samples/Bellbound/) | Jump gaps, collect coins, stomp beetles and ring the summit bells. | [Runner](Samples/Bellbound/Scripts/Runner.cs) | `bellbound` |
 
 The CLI accepts the same folders. From the repository root, run a sample directly or create a separate copy for editing.
 

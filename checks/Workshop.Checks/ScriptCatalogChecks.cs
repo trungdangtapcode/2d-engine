@@ -4,7 +4,7 @@ internal static class ScriptCatalogChecks
 {
     public static void CheckSamples(string samples)
     {
-        foreach (string name in new[] { "BallLab", "StarRelay", "BridgeRun", "RelicRooms" })
+        foreach (string name in new[] { "BallLab", "StarRelay", "BridgeRun", "RelicRooms", "Bellbound" })
         {
             string root = Path.Combine(samples, name);
             Require(File.Exists(Path.Combine(root, "MyGame.csproj")), $"Missing game project for {name}.");

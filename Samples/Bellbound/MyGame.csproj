@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <AssemblyName>MyGame</AssemblyName>
+    <DefaultItemExcludes>$(DefaultItemExcludes);Build/**;**/.git/**;**/*.platformer-staging-*/**;**/*.platformer-backup-*/**</DefaultItemExcludes>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../core/Engine2D.Runtime/Engine2D.Runtime.csproj" />
+    <None Update="project.engine2d.json;Scenes/**/*;Assets/**/*"
+          CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
